@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Juanocracy 👋
+# Hi, I'm Juan Camilo 👋
 
 **Systems Engineering (Computer Science) student · IT Support · Arch Linux user and FOSS advocate**
 
@@ -32,7 +32,8 @@
 
 ## 🔭 What I've been building
 
-- **Dotfiles:** my Linux desktop, plus a Bash script that sets up the whole system
+- **[Dotfiles](https://github.com/Juanocracy/dotfiles):** my Linux desktop, plus a Bash script that sets up the whole system
+- **Bitburner scripts:** JavaScript that plays a programming game for me
 
 ## 📫 Let's talk
 
