@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Juan Camilo 👋
+# Hi, I'm Juanocracy 👋
 
 **Systems Engineering (Computer Science) student · IT Support · Arch Linux user and FOSS advocate**
 
