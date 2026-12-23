@@ -33,7 +33,6 @@
 ## 🔭 What I've been building
 
 - **[Dotfiles](https://github.com/Juanocracy/dotfiles):** my Linux desktop, plus a Bash script that sets up the whole system
-- **Bitburner scripts:** JavaScript that plays a programming game for me
 
 ## 📫 Let's talk
 
